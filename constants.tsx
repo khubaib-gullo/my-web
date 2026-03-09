@@ -64,54 +64,116 @@ const projects = [
 	},
 ];
 
+// export const PROJECTS: Project[] = [
+// 	{
+// 		id: "1",
+// 		title: "DocMind — AI PDF Q&A",
+// 		category: "Generative AI & RAG",
+// 		description:
+// 			"A full-stack Retrieval-Augmented Generation application for semantic document interrogation with page-level source citations and zero-hallucination grounding.",
+// 		tags: ["Next.js 14", "FastAPI", "Groq", "Docker", "FAISS"],
+// 		color: "#1A1A1A",
+// 		gridSpan: "md:col-span-2 md:row-span-2",
+// 	},
+// 	{
+// 		id: "2",
+// 		title: "FinFlow SaaS",
+// 		category: "Full Stack",
+// 		description:
+// 			"Enterprise resource planning dashboard for high-frequency trading firms with real-time analytics.",
+// 		tags: ["Next.js", "Go", "PostgreSQL", "Redis"],
+// 		color: "#FF4500",
+// 		gridSpan: "md:col-span-1 md:row-span-1",
+// 	},
+// 	{
+// 		id: "3",
+// 		title: "LLM Whisperer",
+// 		category: "Natural Language Processing",
+// 		description:
+// 			"An advanced prompt engineering workbench for testing and deploying RAG pipelines at scale.",
+// 		tags: ["LangChain", "OpenAI", "TypeScript", "VectorDB"],
+// 		color: "#1A1A1A",
+// 		gridSpan: "md:col-span-1 md:row-span-2",
+// 	},
+// 	{
+// 		id: "4",
+// 		title: "CryptoSentinel",
+// 		category: "Web3 / Security",
+// 		description:
+// 			"Smart contract vulnerability scanner powered by custom ML models trained on 10M+ audits.",
+// 		tags: ["Solidity", "Python", "Ether.js"],
+// 		color: "#F8F7F2",
+// 		gridSpan: "md:col-span-1 md:row-span-1",
+// 	},
+// 	{
+// 		id: "5",
+// 		title: "CloudSync Pro",
+// 		category: "DevOps / Infrastructure",
+// 		description:
+// 			"Serverless deployment engine designed for multi-cloud orchestration and zero-downtime migrations.",
+// 		tags: ["Docker", "Terraform", "Kubernetes"],
+// 		color: "#1A1A1A",
+// 		gridSpan: "md:col-span-2 md:row-span-1",
+// 	},
+// ];
 export const PROJECTS: Project[] = [
 	{
 		id: "1",
-		title: "NeuralVision AI",
-		category: "Computer Vision",
+		title: "DocMind — AI PDF Q&A",
+		category: "Generative AI & RAG",
 		description:
-			"A real-time edge computing solution for object detection and semantic segmentation with 98% accuracy.",
-		tags: ["Python", "PyTorch", "React", "AWS"],
+			"A full-stack Retrieval-Augmented Generation application for semantic document interrogation with page-level source citations and zero-hallucination grounding.",
+		tags: ["Next.js 14", "FastAPI", "Groq", "Docker", "FAISS"],
+		demoLink: "https://rag-pdf-roan.vercel.app/",
+		sourceLink: "https://github.com/khubaib-gullo/rag-pdf", // Replace with your actual repo
 		color: "#1A1A1A",
 		gridSpan: "md:col-span-2 md:row-span-2",
 	},
 	{
 		id: "2",
-		title: "FinFlow SaaS",
+		title: "Eflyer",
 		category: "Full Stack",
 		description:
 			"Enterprise resource planning dashboard for high-frequency trading firms with real-time analytics.",
 		tags: ["Next.js", "Go", "PostgreSQL", "Redis"],
+		demoLink: "https://eflyer-jade.vercel.app/",
+		sourceLink: "https://eflyer-jade.vercel.app/",
 		color: "#FF4500",
 		gridSpan: "md:col-span-1 md:row-span-1",
 	},
 	{
 		id: "3",
-		title: "LLM Whisperer",
-		category: "Natural Language Processing",
+		title: "Alex Morgan",
+		category: "Personal Portfolio ",
 		description:
 			"An advanced prompt engineering workbench for testing and deploying RAG pipelines at scale.",
-		tags: ["LangChain", "OpenAI", "TypeScript", "VectorDB"],
+		tags: ["Next.js 14", "FastAPI", "Groq", "Docker", "FAISS"],
+		demoLink: "https://alex-portfolio-five-neon.vercel.app/",
+		sourceLink: "https://alex-portfolio-five-neon.vercel.app/",
 		color: "#1A1A1A",
 		gridSpan: "md:col-span-1 md:row-span-2",
 	},
 	{
 		id: "4",
-		title: "CryptoSentinel",
-		category: "Web3 / Security",
+		title: "DigitalNexus",
+		category: "Agency Website",
 		description:
 			"Smart contract vulnerability scanner powered by custom ML models trained on 10M+ audits.",
-		tags: ["Solidity", "Python", "Ether.js"],
+		tags: ["Typescript", "Next.js", "Supabase.js", "TailwindCSS"],
+		demoLink: "https://digital-nexus-two.vercel.app/",
+		sourceLink: "https://digital-nexus-two.vercel.app/",
 		color: "#F8F7F2",
 		gridSpan: "md:col-span-1 md:row-span-1",
 	},
 	{
 		id: "5",
-		title: "CloudSync Pro",
-		category: "DevOps / Infrastructure",
+		title: "Stride & Style",
+		category: "Ecommerce",
 		description:
 			"Serverless deployment engine designed for multi-cloud orchestration and zero-downtime migrations.",
-		tags: ["Docker", "Terraform", "Kubernetes"],
+		tags: ["Typescript", "Next.js", "Supabase.js", "TailwindCSS"],
+		demoLink: "https://stride-style-three.vercel.app/",
+		sourceLink: "https://stride-style-three.vercel.app/",
 		color: "#1A1A1A",
 		gridSpan: "md:col-span-2 md:row-span-1",
 	},

@@ -178,13 +178,13 @@ const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) => {
 						{/* Sticky/Fixed Bottom Actions on Mobile for better reach */}
 						<div className="flex flex-col sm:flex-row gap-3 mt-auto md:mt-0">
 							<a
-								href="#"
+								href={project.sourceLink}
 								className="flex-1 bg-[#1A1A1A] text-white py-4 px-8 rounded-2xl md:rounded-full flex items-center justify-center gap-2 font-bold uppercase tracking-widest text-sm hover:bg-[#FF4500] transition-colors"
 							>
 								<Github size={18} /> Source
 							</a>
 							<a
-								href="#"
+								href={project.demoLink}
 								className="flex-1 border-2 border-[#1A1A1A] text-[#1A1A1A] py-4 px-8 rounded-2xl md:rounded-full flex items-center justify-center gap-2 font-bold uppercase tracking-widest text-sm hover:bg-[#1A1A1A] hover:text-white transition-all"
 							>
 								<ExternalLink size={18} /> Live Demo
